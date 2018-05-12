@@ -7,7 +7,8 @@ This is a bachelor project, made by [Michael Bråten](https://github.com/Hifoz) 
 Link to thesis: *\<to be added\>*
 
 ### Releases: ###
-**Windows:** https://github.com/Hifoz/TGAG/releases/tag/v1.0
+**Windows:** https://github.com/Hifoz/TGAG/releases/tag/v1.0  
+No releases have been made for linux or macOS, as neither of us have machines with these operating systems available, that also meets the minimum system requirements of Unity 2017.2.
 
 ### Other repositories: ###
 https://github.com/Muff1nz/TGAG_PythonScripts contains python scripts used for graphing benchmark data for use in our thesis.
