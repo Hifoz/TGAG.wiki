@@ -4,7 +4,7 @@ Abstract: *The Grass is Always Greener  is an exploration game with a procedural
 
 This is a bachelor project, made by [Michael Bråten](https://github.com/Hifoz) and [Martin Bjerknes](https://github.com/Muff1nz), students at NTNU in Gjøvik who are studying Game Programming.
 
-Link to thesis: <to be added>
+Link to thesis: *\<to be added\>*
 
 
 ##### Other repositories:
