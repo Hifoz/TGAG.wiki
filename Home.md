@@ -6,6 +6,8 @@ This is a bachelor project, made by [Michael Bråten](https://github.com/Hifoz) 
 
 Link to thesis: *\<to be added\>*
 
+Video showcase: https://youtu.be/jQ98rQoNjHA
+
 ### Releases: ###
 **Windows:** https://github.com/Hifoz/TGAG/releases/tag/v1.0  
 No releases have been made for linux or macOS, as neither of us have machines with these operating systems available, that also meets the minimum system requirements of Unity 2017.2.
